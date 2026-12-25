@@ -1,0 +1,17 @@
+{
+  "organization": "Apex AI Labs",
+  "fiscal_year": 2026,
+  "employees": [
+    {
+      "id": 101,
+      "name": "Aarav Sharma",
+      "active": true
+    },
+    {
+      "id": 103,
+      "name": "Kabir Verma",
+      "active": false
+    }
+  ],
+  "last_recall_score": null
+}

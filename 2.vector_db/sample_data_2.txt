@@ -1,0 +1,1 @@
+Deep Learning (DL) is a specialized subset of Machine Learning that uses multi-layered artificial neural networks—such as Convolutional Neural Networks and Transformers—to automatically learn complex representations from large volumes of unstructured data, powering modern computer vision, speech recognition, embedding models, and Large Language Models.
