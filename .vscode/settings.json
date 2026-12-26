@@ -1,5 +1,6 @@
 {
     "python.analysis.typeCheckingMode": "standard",
     "python.terminal.useEnvFile": true,
-    "antigravity.enableInlineDiff": true
+    "antigravity.enableInlineDiff": true,
+    "editor.inlineSuggest.enabled": true
 }
