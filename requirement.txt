@@ -28,3 +28,4 @@ langchain-text-splitters
 langchain-chroma
 langgraph
 langsmith>=0.14.9
+ddgs

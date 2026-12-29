@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "chromadb>=1.5.9",
+    "ddgs>=9.16.1",
     "docx2txt>=0.9",
     "faiss-cpu>=1.16.0",
     "jq>=1.13.0",
