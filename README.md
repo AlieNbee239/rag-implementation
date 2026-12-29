@@ -1,6 +1,6 @@
 # RAG Implementation
 
-A hands-on collection of Retrieval-Augmented Generation (RAG) experiments and notebooks covering the end-to-end RAG pipeline—from document ingestion and embeddings to vector databases, semantic chunking, and hybrid search.
+A hands-on collection of Retrieval-Augmented Generation (RAG) and AI agent experiments—covering document ingestion, embeddings, vector databases, semantic chunking, hybrid search, updated LangChain APIs, and LangGraph workflows.
 
 ## Repository Structure
 
@@ -12,6 +12,8 @@ A hands-on collection of Retrieval-Augmented Generation (RAG) experiments and no
 ├── 3.faiss/             # Vector indexing & LCEL RAG chains with FAISS
 ├── 4.advance_chunk/     # Semantic chunking experiments
 ├── 5.Hybrid_search/     # Hybrid search (BM25 + dense) & reranking
+├── 6.updated langchain/ # Streaming responses & custom tool calling (@tool, bind_tools)
+├── 7.langGraph/         # LangGraph workflows, StateGraph, routers, and tool-calling agents
 ├── src/rag/             # Package entry point
 ├── pyproject.toml       # Project metadata & dependencies (uv)
 └── requirement.txt      # Pip-compatible dependency list
@@ -26,7 +28,9 @@ A hands-on collection of Retrieval-Augmented Generation (RAG) experiments and no
 | **2. Vector DB** | `2.vector_db/cromadb.ipynb` | ChromaDB persistence, similarity search, prompt templates, and RAG chains |
 | **3. FAISS** | `3.faiss/faiss.ipynb` | FAISS index creation/loading and RAG chains using LangChain Expression Language (LCEL) |
 | **4. Advanced Chunking** | `4.advance_chunk/semanticChunking.ipynb` | Semantic text chunking with `langchain-experimental` |
-| **5. Hybrid Search** | `5.Hybrid_search/hybrid.ipynb`, `5.Hybrid_search/reranking.ipynb` | Combining sparse (BM25) and dense retrieval with reranking |
+| **5. Hybrid Search** | `5.Hybrid_search/hybrid.ipynb`, `5.Hybrid_search/reranking.ipynb` | Combining sparse (BM25) and dense retrieval with LLM reranking |
+| **6. Updated LangChain** | `6.updated langchain/langchaim.ipynb` | Streaming (`model.stream()`) and custom tool calling (`@tool`, `bind_tools`) |
+| **7. LangGraph** | `7.langGraph/1.basics/simple_graph.ipynb`, `7.langGraph/1.basics/routerAndTools.ipynb` | `StateGraph`, `TypedDict` state, conditional edges, `ToolNode`, `tools_condition`, Wikipedia & DuckDuckGo search tools |
 
 ## Tech Stack
 
@@ -34,7 +38,7 @@ A hands-on collection of Retrieval-Augmented Generation (RAG) experiments and no
 - **Vector Stores:** ChromaDB, FAISS (`faiss-cpu`)
 - **Embeddings & Models:** Hugging Face (`sentence-transformers`), OpenAI, Groq
 - **Document Loaders:** PyMuPDF, PyPDF, `python-docx`, `docx2txt`, `unstructured`, `jq`, `pandas`
-- **Retrieval:** `rank-bm25`
+- **Retrieval & Tools:** `rank-bm25`, `wikipedia`, `ddgs` (DuckDuckGo Search)
 
 ## Getting Started
 
