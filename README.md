@@ -14,6 +14,7 @@ A hands-on collection of Retrieval-Augmented Generation (RAG) and AI agent exper
 ├── 5.Hybrid_search/     # Hybrid search (BM25 + dense) & reranking
 ├── 6.updated langchain/ # Streaming responses & custom tool calling (@tool, bind_tools)
 ├── 7.langGraph/         # LangGraph workflows, StateGraph, routers, and tool-calling agents
+├── 8.AgentsArchitecture/# ReAct agent architecture with Wikipedia, web search, and LangSmith tracing
 ├── src/rag/             # Package entry point
 ├── pyproject.toml       # Project metadata & dependencies (uv)
 └── requirement.txt      # Pip-compatible dependency list
@@ -31,6 +32,7 @@ A hands-on collection of Retrieval-Augmented Generation (RAG) and AI agent exper
 | **5. Hybrid Search** | `5.Hybrid_search/hybrid.ipynb`, `5.Hybrid_search/reranking.ipynb` | Combining sparse (BM25) and dense retrieval with LLM reranking |
 | **6. Updated LangChain** | `6.updated langchain/langchaim.ipynb` | Streaming (`model.stream()`) and custom tool calling (`@tool`, `bind_tools`) |
 | **7. LangGraph** | `7.langGraph/1.basics/simple_graph.ipynb`, `7.langGraph/1.basics/routerAndTools.ipynb` | `StateGraph`, `TypedDict` state, conditional edges, `ToolNode`, `tools_condition`, Wikipedia & DuckDuckGo search tools |
+| **8. Agents Architecture** | `8.AgentsArchitecture/React.ipynb` | ReAct agent setup with Wikipedia + DuckDuckGo tools, `add_messages` state, and LangSmith tracing |
 
 ## Tech Stack
 
